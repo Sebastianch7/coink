@@ -46,7 +46,7 @@ const locationSlice = createSlice({
             })
             .addCase(fetchDepartments.fulfilled, (state, action) => {
                 state.departments = action.payload;
-                state.municipalities = []; // Reset municipalities when department changes
+                state.municipalities = [];
             })
             .addCase(fetchMunicipalities.fulfilled, (state, action) => {
                 state.municipalities = action.payload;

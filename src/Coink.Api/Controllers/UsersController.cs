@@ -30,7 +30,6 @@ public class UsersController : ControllerBase
         }
         catch (Exception ex)
         {
-            // Log exception
             return StatusCode(500, new { Message = "An error occurred while registering the user.", Details = ex.Message });
         }
     }

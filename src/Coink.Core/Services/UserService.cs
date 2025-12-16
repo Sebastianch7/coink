@@ -14,9 +14,7 @@ public class UserService : IUserService
     }
 
     public async Task RegisterUserAsync(UserRegistrationDto userDto)
-    {
-        // Business Logic Validation (if any additional needed beyond DTO)
-        
+    {        
         var user = new User
         {
             Name = userDto.Name,
