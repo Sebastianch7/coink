@@ -1,0 +1,15 @@
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.csproj.AssemblyReference.cache
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.AssemblyInfoInputs.cache
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.AssemblyInfo.cs
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.csproj.CoreCompileInputs.cache
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/bin/Debug/net8.0/Coink.Infrastructure.deps.json
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/bin/Debug/net8.0/Coink.Infrastructure.dll
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/bin/Debug/net8.0/Coink.Infrastructure.pdb
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/bin/Debug/net8.0/Coink.Core.dll
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/bin/Debug/net8.0/Coink.Core.pdb
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.In.1A2ECB4B.Up2Date
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.dll
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/refint/Coink.Infrastructure.dll
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/Coink.Infrastructure.pdb
+/Applications/MAMP/htdocs/coink/src/Coink.Infrastructure/obj/Debug/net8.0/ref/Coink.Infrastructure.dll
